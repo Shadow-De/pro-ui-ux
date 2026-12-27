@@ -44,3 +44,7 @@ It reports issues such as low contrast, small tap targets, sideways scroll, unla
 ## Status
 
 Early version. Tried on one web page; not yet tested on a native iOS or Android app.
+
+## License
+
+MIT. See [LICENSE](LICENSE).
